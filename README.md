@@ -1,135 +1,71 @@
-<!--
-  ██████╗ ██╗ ██████╗ ███╗   ███╗ █████╗ ██████╗
-  ██╔══██╗██║██╔═══██╗████╗ ████║██╔══██╗██╔══██╗
-  ██████╔╝██║██║   ██║██╔████╔██║███████║██║  ██║
-  ██╔══██╗██║██║   ██║██║╚██╔╝██║██╔══██║██║  ██║
-  ██║  ██║██║╚██████╔╝██║ ╚═╝ ██║██║  ██║██████╔╝
-  ╚═╝  ╚═╝╚═╝ ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═════╝
--->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007AFF,100:5856D6&height=200&section=header&text=Anwin%20KM&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20iOS%20Engineer%20%C2%B7%20Mobile%20Architect%20%C2%B7%20Fintech&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Anwin%20KM&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Senior%20iOS%20Engineer&descSize=20&descAlignY=56&descAlign=50" width="100%" alt="Anwin KM"/>
+
+<a href="https://github.com/RioMad">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Anwin+%F0%9F%91%8B;Senior+iOS+Engineer+%C2%B7+4%2B+years;Swift+%C2%B7+UIKit+%C2%B7+SwiftUI;Building+banking+apps+for+500K%2B+users;Shipping+faster+with+Agentic+AI" alt="Typing intro"/>
+</a>
 
 <br/><br/>
 
-<a href="https://anwin-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="mailto:anwinkottarathmeethal@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/anwin-kottarathmeethal-04679813b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <img src="https://komarev.com/ghpvc/?username=RioMad&style=for-the-badge&color=007AFF&label=PROFILE+VIEWS"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://anwin-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anwin-kottarathmeethal-04679813b)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anwinkottarathmeethal@gmail.com)
 
 </div>
 
 ---
 
-## ⚡ `whoami`
+## About me
 
-```swift
-struct AnwinKM {
-    let role     = "Senior iOS Engineer"
-    let company  = "Acabes International"
-    let product  = "Reflect Neobank 🇯🇴"
-    let focus    = ["SwiftUI", "MVVM", "Fintech"]
-    let users    = "500K+ across MENA & EU"
-    let uptime   = "99.9% crash-free 🔥"
-    let award    = "🏆 Gen AI Hackathon Winner"
+- 📱 Senior iOS Engineer with **4+ years** of experience building banking and fintech apps
+- 🏦 Working on **Reflect**, Arab Bank's digital-only neobank in Jordan, at **Acabes International**
+- 👥 Apps used by **500,000+ users** across MENA and the EU, at **99.9% crash-free sessions**
+- 🤖 Using **agentic AI** (Claude Code + MCP) every day to ship faster with a human check on every change
+- 🏆 Winner of an internal **Gen AI Hackathon**
+- 📫 Reach me at **anwinkottarathmeethal@gmail.com**
 
-    func currentlyBuilding() -> String {
-        return "Reva AI — multilingual financial assistant"
-    }
-}
-```
+## What I work on
 
----
+**Fintech**
+- Real-time payments (CLIQ & IBURAQ), digital wallets, P2P and bill pay
+- Crypto trading, add funds and withdraw
+- FaceTec / ZID 3D liveness onboarding, Face ID / Touch ID, GDPR, encryption
 
-## 🛠 Tech Stack
+**AI**
+- **Reva AI**: an Arabic/English financial assistant with voice-to-voice, voice-note transcription and text chat
+- **Jira → Fix agent**: a Claude Code command that takes ticket IDs, fixes each one and saves before/after screenshots for QA
+- **Figma design audit**: uses the Figma MCP server to check English and Arabic screens against the latest designs
 
-<p align="center">
-<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
-<img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white"/>
-<img src="https://img.shields.io/badge/UIKit-2396F3?style=flat-square&logo=apple&logoColor=white"/>
-<img src="https://img.shields.io/badge/Combine-1C1C1E?style=flat-square&logo=apple&logoColor=white"/>
-<img src="https://img.shields.io/badge/Xcode-1575F9?style=flat-square&logo=xcode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=c&logoColor=white"/>
-<br/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=black"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/CocoaPods-EE3322?style=flat-square&logo=cocoapods&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
-</p>
+**Engineering**
+- MVVM and Clean Architecture
+- Swift 6 concurrency: async/await and actors
+- WKWebView mini-app framework
+- Arabic/English localization and RTL
+- XCTest, CI/CD with Fastlane and GitHub Actions
 
----
+## Tech stack
 
-## 📦 Expertise Bento
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?style=flat&logo=swift&logoColor=white)
+![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat&logo=apple&logoColor=white)
+![Combine](https://img.shields.io/badge/Combine-333333?style=flat&logo=apple&logoColor=white)
+![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=flat&logo=c&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-1575F9?style=flat&logo=xcode&logoColor=white)
+![Core Data](https://img.shields.io/badge/Core_Data-5856D6?style=flat&logo=apple&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![Fastlane](https://img.shields.io/badge/Fastlane-00C853?style=flat&logo=fastlane&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 
-<table><tr><td width="50%">
+## GitHub stats
 
-### 🏦 Fintech Engineering
-```
-✦ Real-time payments (CLIQ & IBURAQ)
-✦ Digital wallets & P2P transfers
-✦ GDPR · JWT · Data encryption
-✦ 3D liveness check onboarding
-✦ FaceID / TouchID biometrics
-```
-
-</td><td width="50%">
-
-### 🧱 Architecture
-```
-✦ MVVM + Clean Architecture
-✦ SwiftUI component libraries
-✦ Async/Await · GCD concurrency
-✦ TDD with XCTest
-✦ CI/CD — Fastlane + GitHub Actions
-```
-
-</td></tr></table>
+![Anwin's GitHub stats](https://github-readme-stats.vercel.app/api?username=RioMad&show_icons=true&count_private=true&hide_border=true)
 
 ---
 
-## 🤖 Spotlight — Reva AI
+💼 Open to Senior iOS roles. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/anwin-kottarathmeethal-04679813b) or by [email](mailto:anwinkottarathmeethal@gmail.com).
 
-<details><summary><b>Intelligent Multilingual Financial Assistant — click to expand</b></summary><br/>
-
-| Module | What it does |
-|--------|-------------|
-| 🤖 Conversational AI | Arabic/English chatbot for 24/7 financial ops |
-| 🎤 Voice Interface | Voice-to-Voice + note transcription |
-| 📊 Smart Analytics | NLP on real-time transaction data |
-| 🎯 Smart Placement | Persistent floating AI icon UX |
-
-</details>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=RioMad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=007AFF&icon_color=5856D6&text_color=ffffff&count_private=true"/>
-<img height="180" src="https://streak-stats.demolab.com?user=RioMad&theme=tokyonight&hide_border=true&background=0D1117&ring=007AFF&fire=FF6B35&currStreakLabel=007AFF"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RioMad&theme=react-dark&hide_border=true&bg_color=0D1117&color=007AFF&line=5856D6&point=FF6B35" width="100%"/>
-
-</div>
-
----
-
-## 🏅 Highlights
-
-<div align="center">
-
-![](https://img.shields.io/badge/Crash--Free_Sessions-99.9%25-007AFF?style=for-the-badge&logo=swift&logoColor=white)
-![](https://img.shields.io/badge/Active_Users-500K%2B-5856D6?style=for-the-badge&logo=apple&logoColor=white)
-![](https://img.shields.io/badge/User_Growth-+30%25_EU-34C759?style=for-the-badge&logo=trendmicro&logoColor=white)
-![](https://img.shields.io/badge/Gen_AI_Hackathon-Winner_🏆-FF9500?style=for-the-badge&logo=openai&logoColor=white)
-![](https://img.shields.io/badge/Experience-3.6%2B_Years-FF2D55?style=for-the-badge&logo=xcode&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5856D6,100:007AFF&height=100&section=footer" width="100%"/>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" width="100%"/>
